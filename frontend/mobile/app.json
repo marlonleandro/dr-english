@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Dr. English",
+    "slug": "dr-english",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "drenglish",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.drenglish.mobile",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Dr. English usa el microfono para practicar conversaciones de ingles con tu profesor IA."
+      }
+    },
+    "android": {
+      "package": "com.drenglish.mobile",
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
